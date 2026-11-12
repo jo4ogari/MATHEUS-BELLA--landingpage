@@ -1,0 +1,24 @@
+node_modules
+dist
+.vercel
+
+# SEGREDOS: nunca podem ir para o GitHub nem para lugar nenhum
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Arquivos originais (pesados ou pessoais). O site usa só as versões otimizadas de public/.
+# Para gerar de novo: coloque os originais na pasta e rode "npm run assets".
+/*.JPEG
+/*.jpeg
+/*.jpg
+/*.PNG
+/*.png
+/*.mp4
+/*.ogg
+/videos-higgsfield/
+/brag-output/
+/Claude outputs/
+*.zip
