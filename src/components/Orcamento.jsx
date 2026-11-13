@@ -243,7 +243,7 @@ export default function Orcamento() {
             <p className="kicker">Resumo</p>
             <dl className="resumo-lista">
               <div><dt>Formato</dt><dd>{formato ? <>{formato.nome}<span>{brl(formato.preco)}</span></> : <em>Escolha um formato</em>}</dd></div>
-              <div><dt>Duração</dt><dd>{duracao.nome}<span>blocos de 30 min</span></dd></div>
+              <div><dt>Duração</dt><dd>{duracao.nome}<span>{duracao.curto}</span></dd></div>
               <div><dt>DJ simples</dt><dd>{dj ? <>Sim<span>+ {brl(DJ.preco)}</span></> : '—'}</dd></div>
             </dl>
             <div className="resumo-total">

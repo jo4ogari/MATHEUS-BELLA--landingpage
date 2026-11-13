@@ -42,6 +42,15 @@ export const DURACOES = [
     nome: '2h30 de música',
     detalhe: 'em blocos de 30 min tocados, com pausas curtas entre eles',
     resumo: '2h30 (blocos de 30 min)',
+    curto: 'blocos de 30 min',
+    adicional: 0,
+  },
+  {
+    id: '2h30-direto',
+    nome: '2h30 sem pausas',
+    detalhe: 'música do início ao fim, sem intervalos',
+    resumo: '2h30 (sem pausas)',
+    curto: 'sem pausas',
     adicional: 0,
   },
 ]

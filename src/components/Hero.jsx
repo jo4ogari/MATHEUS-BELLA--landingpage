@@ -22,7 +22,7 @@ const BLOCOS = [
     rotulo: 'O show',
     titulo: (<><span className="grad">2h30</span> de<br />música ao vivo.</>),
     texto: 'Em blocos de 30 minutos tocados, com pausas curtas entre eles.',
-    tags: ['2h30', 'Blocos de 30 min'],
+    tags: ['2h30', 'Blocos de 30 min', 'Ou sem pausas'],
   },
   {
     faixa: [0.66, 0.86],
