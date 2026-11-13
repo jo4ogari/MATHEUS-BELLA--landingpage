@@ -228,8 +228,8 @@ export default function Orcamento() {
                 </div>
                 {/* Isca para robôs: pessoas não veem este campo. Se vier preenchido, o pedido é ignorado. */}
                 <div className="campo-isca" aria-hidden="true">
-                  <label htmlFor="f-empresa">Empresa</label>
-                  <input id="f-empresa" type="text" name="empresa" tabIndex={-1} autoComplete="off" value={dados.empresa} onChange={set('empresa')} />
+                  <label htmlFor="mb-hp-campo">Não preencha</label>
+                  <input id="mb-hp-campo" type="text" name="mb_hp_campo" tabIndex={-1} autoComplete="new-password" data-lpignore="true" data-1p-ignore="true" data-form-type="other" value={dados.empresa} onChange={set('empresa')} />
                 </div>
                 <div className="campo campo-full">
                   <label htmlFor="f-msg">Mensagem <span className="opcional">(opcional)</span></label>
